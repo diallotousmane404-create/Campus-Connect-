@@ -157,3 +157,7 @@ campus-connect/
 ├── vercel.json
 └── vite.config.js
 ```
+
+## Publications des étudiants
+Onglet « Publications » de l'accueil : texte, photos, vidéos, audio et documents (50 Mo), « J'aime », commentaires, favoris.
+Les admins peuvent supprimer toute publication. Base : `supabase/publications.sql` (déjà installé sur le projet).

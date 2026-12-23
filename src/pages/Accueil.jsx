@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { Atom, ChevronRight, Code2, FlaskConical, Globe2, Search, Sprout, BookOpen } from 'lucide-react';
 import CarteDocument from '../components/CarteDocument.jsx';
 import Pagination from '../components/Pagination.jsx';
+import Publications from '../components/Publications.jsx';
 import { Erreur, Squelettes, Vide } from '../components/Etats.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
 import { useReferentiel } from '../context/ReferentielContext.jsx';
@@ -52,6 +53,7 @@ export default function Accueil() {
   const q = params.get('q') ?? '';
   const [saisie, setSaisie] = useState(q);
   const texte = q.trim();
+  const social = params.get('onglet') === 'publications';
 
   // Attend la fin de la frappe pour économiser la connexion.
   useEffect(() => {
@@ -67,6 +69,15 @@ export default function Accueil() {
         <p className="discret">{APP.etablissement}. Cours, TD, TP, examens et corrigés.</p>
       </div>
 
+      <div className="flex gap-2">
+        {[[false, 'Cours', {}], [true, 'Publications', { onglet: 'publications' }]].map(([v, nom, p]) => (
+          <button key={nom} type="button" aria-pressed={social === v} className={`${social === v ? 'btn-principal' : 'btn-secondaire'} flex-1`}
+            onClick={() => { setSaisie(''); setParams(p); }}>{nom}</button>
+        ))}
+      </div>
+
+      {social ? <Publications /> : (
+      <>
       <form role="search" onSubmit={(e) => { e.preventDefault(); setParams(saisie ? { q: saisie } : {}); }} className="relative">
         <label htmlFor="recherche" className="sr-only">Rechercher par titre, matière ou type</label>
         <Search className="absolute left-3 top-3 text-slate-500" size={20} aria-hidden />
@@ -100,6 +111,8 @@ export default function Accueil() {
           </section>
           <Recents />
         </>
+      )}
+      </>
       )}
     </div>
   );

@@ -34,6 +34,7 @@ export function ecrire(cle, valeur) {
 export function messageErreur(erreur) {
   const m = erreur?.message || '';
   if (/trop de messages/i.test(m)) return 'Vous envoyez trop vite. Patientez une minute.';
+  if (/limite de publications/i.test(m)) return 'Limite atteinte : 15 publications par heure.';
   if (/invalid login/i.test(m)) return 'Email ou mot de passe incorrect.';
   if (/already registered/i.test(m)) return 'Un compte existe déjà avec cet email.';
   if (/email not confirmed/i.test(m)) return 'Confirmez votre email avant de vous connecter.';
