@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'sn.uasz.campusconnect'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'sn.uasz.campusconnect'
+        minSdk 24
+        targetSdk 34
+        versionCode Integer.parseInt(System.getenv('GITHUB_RUN_NUMBER') ?: '1')
+        versionName '1.0'
+    }
+
+    buildTypes {
+        // Signature provisoire : une nouvelle construction demande de désinstaller l'ancienne APK.
+        release { signingConfig signingConfigs.debug }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
