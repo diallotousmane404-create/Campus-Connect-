@@ -1,0 +1,247 @@
+{
+ "filiere": "mpi",
+ "niveau": "L1",
+ "annee": "2025-2026",
+ "documents": [
+  {
+   "fichier": "01.pdf",
+   "drive": "11bKQOSVZwGp8E7cnSsNhJrlZQ_pfHjDH",
+   "taille": 169066,
+   "semestre": 1,
+   "matiere": "Algèbre 1",
+   "type": "Cours",
+   "titre": "Logique et raisonnements",
+   "enseignant": null
+  },
+  {
+   "fichier": "02.pdf",
+   "drive": "1aU7f0DzZwHVnHKdunjx8fz7GvBO-_8Q7",
+   "taille": 276376,
+   "semestre": 1,
+   "matiere": "Algèbre 1",
+   "type": "Cours",
+   "titre": "Ensembles, applications et relations binaires",
+   "enseignant": null
+  },
+  {
+   "fichier": "03.pdf",
+   "drive": "1dptD880s1fXMUwOlZWFwXhW3xxGZIbXG",
+   "taille": 342550,
+   "semestre": 1,
+   "matiere": "Algèbre 1",
+   "type": "Cours",
+   "titre": "Structures algébriques 1",
+   "enseignant": null
+  },
+  {
+   "fichier": "04.pdf",
+   "drive": "11tX8vDXOlDYxLvNyPBpA1RBh_4wEVH6Y",
+   "taille": 251503,
+   "semestre": 1,
+   "matiere": "Analyse 1",
+   "type": "Cours",
+   "titre": "Les suites",
+   "enseignant": null
+  },
+  {
+   "fichier": "05.pdf",
+   "drive": "17DT-ogcucJlePKolcACIi5VXs5HJvySB",
+   "taille": 1440953,
+   "semestre": 1,
+   "matiere": "Introduction à l’informatique",
+   "type": "Cours",
+   "titre": "Informatique : cours 1",
+   "enseignant": null
+  },
+  {
+   "fichier": "06.pdf",
+   "drive": "1R4lu5XYMCXJHmGkm3ZXg-6cbKG_XTj1v",
+   "taille": 1566164,
+   "semestre": 1,
+   "matiere": "Introduction à l’informatique",
+   "type": "Cours",
+   "titre": "Informatique : cours 2",
+   "enseignant": null
+  },
+  {
+   "fichier": "07.pdf",
+   "drive": "1P0vkqOMQLTj_qwvNt9yzgva3NjfRREkA",
+   "taille": 1257502,
+   "semestre": 1,
+   "matiere": "Introduction à l’informatique",
+   "type": "Cours",
+   "titre": "Informatique : cours 3",
+   "enseignant": null
+  },
+  {
+   "fichier": "08.pdf",
+   "drive": "1wX0dDfZzr31XadTvX_DdxhUpXtlHxnlJ",
+   "taille": 632307,
+   "semestre": 1,
+   "matiere": "Introduction à l’informatique",
+   "type": "TP",
+   "titre": "Informatique : TP 1",
+   "enseignant": null
+  },
+  {
+   "fichier": "09.pdf",
+   "drive": "1rJDqZymJH3pNLV7Zw3YMuGvcwl13eDFv",
+   "taille": 346433,
+   "semestre": 1,
+   "matiere": "Introduction à l’informatique",
+   "type": "TP",
+   "titre": "Informatique : TP 2",
+   "enseignant": null
+  },
+  {
+   "fichier": "10.pdf",
+   "drive": "1xE92aaWdJKcsBGwpFgGVsGvTQe-RcLA1",
+   "taille": 433561,
+   "semestre": 1,
+   "matiere": "Introduction à l’informatique",
+   "type": "TP",
+   "titre": "Informatique : TP 3",
+   "enseignant": null
+  },
+  {
+   "fichier": "11.pdf",
+   "drive": "1KW7MpHJufp3uj7UYryRykGVZob_T0rQV",
+   "taille": 533612,
+   "semestre": 1,
+   "matiere": "Introduction à l’informatique",
+   "type": "TP",
+   "titre": "Informatique : TP 4",
+   "enseignant": null
+  },
+  {
+   "fichier": "12.pdf",
+   "drive": "1w64zO8UDAZW8z_jYzddnrNaMSmRq_wXy",
+   "taille": 151836,
+   "semestre": 1,
+   "matiere": "Mécanique",
+   "type": "Cours",
+   "titre": "Chapitre 3 : théorèmes généraux",
+   "enseignant": null
+  },
+  {
+   "fichier": "13.pdf",
+   "drive": "1xwRrnXWFTdSp6CGvR4Sbg7X-QeUgmL-1",
+   "taille": 226107,
+   "semestre": 2,
+   "matiere": "Algèbre 2",
+   "type": "Cours",
+   "titre": "Matrices",
+   "enseignant": null
+  },
+  {
+   "fichier": "14.pdf",
+   "drive": "1YcZJYZ3iptYRa1LxEZ2v2aV8_b5HkDUW",
+   "taille": 265037,
+   "semestre": 2,
+   "matiere": "Algèbre 2",
+   "type": "Cours",
+   "titre": "Espaces vectoriels",
+   "enseignant": null
+  },
+  {
+   "fichier": "15.pdf",
+   "drive": "1GqvxhFRxIlnDMd_C4bhJ4-isX4efLbVB",
+   "taille": 224414,
+   "semestre": 2,
+   "matiere": "Algèbre 2",
+   "type": "Cours",
+   "titre": "Matrices et applications linéaires",
+   "enseignant": null
+  },
+  {
+   "fichier": "16.pdf",
+   "drive": "1ECY_dbjRiC4_sHbCTj0dlo1aEr8LCDsy",
+   "taille": 330029,
+   "semestre": 2,
+   "matiere": "Analyse 2",
+   "type": "Cours",
+   "titre": "Équations différentielles",
+   "enseignant": null
+  },
+  {
+   "fichier": "17.pdf",
+   "drive": "1FondbIvE5QFn64qEzI8et9K6InLsYk9g",
+   "taille": 270371,
+   "semestre": 2,
+   "matiere": "Analyse 2",
+   "type": "Cours",
+   "titre": "Intégrales",
+   "enseignant": null
+  },
+  {
+   "fichier": "18.pdf",
+   "drive": "1A4ZOl_IYb5LwylSVzQZBW7Q37ZbsqVMl",
+   "taille": 240547,
+   "semestre": 2,
+   "matiere": "Analyse 2",
+   "type": "Cours",
+   "titre": "Développements limités",
+   "enseignant": null
+  },
+  {
+   "fichier": "19.pdf",
+   "drive": "1K5md_KzrgArePouOP29S5tHANUnnwXA0",
+   "taille": 121302,
+   "semestre": 2,
+   "matiere": "Analyse 2",
+   "type": "Cours",
+   "titre": "Dérivabilité des fonctions réelles",
+   "enseignant": null
+  },
+  {
+   "fichier": "20.pdf",
+   "drive": "1CVpcOslhf26t855dkO9-jd8EcQn7NJym",
+   "taille": 1047199,
+   "semestre": 2,
+   "matiere": "Algorithme et programmation 2",
+   "type": "Cours",
+   "titre": "Chapitre 6 : tableaux et chaînes de caractères",
+   "enseignant": "Pr Ousmane Diallo"
+  },
+  {
+   "fichier": "21.pdf",
+   "drive": "1djpidha8lo9Q9x4on_wNK4ZKBM_PYcdW",
+   "taille": 600718,
+   "semestre": 2,
+   "matiere": "Algorithme et programmation 2",
+   "type": "Cours",
+   "titre": "Chapitre 7 : les sous-programmes",
+   "enseignant": "Pr Ousmane Diallo"
+  },
+  {
+   "fichier": "22.pdf",
+   "drive": "1S-K2pJUaO0ZUNkCf-CTu79BNp0HQ2qra",
+   "taille": 554721,
+   "semestre": 2,
+   "matiere": "Algorithme et programmation 2",
+   "type": "Cours",
+   "titre": "Chapitre 8 : structures d’enregistrement",
+   "enseignant": "Pr Ousmane Diallo"
+  },
+  {
+   "fichier": "23.pdf",
+   "drive": "1kkDeIXhqKnduMpJA5E9SrOmK-m65FJ6L",
+   "taille": 1994829,
+   "semestre": 2,
+   "matiere": "Logique combinatoire",
+   "type": "Cours",
+   "titre": "Logique combinatoire et séquentielle",
+   "enseignant": null
+  },
+  {
+   "fichier": "24.pdf",
+   "drive": "1wtHoTHE2foOUcGD86dTat9XPQNQWw3-h",
+   "taille": 1308621,
+   "semestre": 2,
+   "matiere": "Électricité",
+   "type": "Cours",
+   "titre": "Chapitre 3 : régime sinusoïdal",
+   "enseignant": null
+  }
+ ]
+}
