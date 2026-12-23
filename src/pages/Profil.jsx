@@ -56,6 +56,11 @@ export default function Profil() {
         </div>
         <Liste ids={historique} vide="Aucun document consulté" />
       </section>
+
+      <footer className="discret border-t border-slate-200 pt-4 text-center dark:border-slate-800">
+        Application développée par <strong>Ousmane Diallo</strong> et <strong>Amadou Mbane</strong>,
+        étudiants en mathématiques informatique.
+      </footer>
     </div>
   );
 }
