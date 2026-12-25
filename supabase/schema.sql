@@ -291,3 +291,16 @@ alter publication supabase_realtime add table public.messages;
 
 revoke execute on function public.is_admin() from public, anon;
 grant execute on function public.is_admin() to authenticated, service_role;
+
+-- ---------- Disciplines (Mathématiques, Physique, Informatique) ----------
+alter table public.matieres add column domaine text check (domaine in ('Mathématiques','Physique','Informatique'));
+create or replace view public.documents_vue with (security_invoker = true) as
+select d.id, d.titre, d.description, d.matiere_id, d.type, d.enseignant, d.annee,
+       d.file_url, d.file_path, d.file_name, d.file_size, d.created_at,
+       m.nom as matiere, m.filiere_id, m.niveau, m.semestre,
+       f.nom as filiere, f.code as filiere_code,
+       lower(extensions.unaccent(d.titre || ' ' || m.nom || ' ' || d.type)) as recherche,
+       m.domaine
+from public.documents d
+join public.matieres m on m.id = d.matiere_id
+join public.filieres f on f.id = m.filiere_id;

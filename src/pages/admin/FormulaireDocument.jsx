@@ -3,6 +3,7 @@ import { Upload } from 'lucide-react';
 import { useReferentiel } from '../../context/ReferentielContext.jsx';
 import { supabase } from '../../lib/supabase.js';
 import { retirerFichier, televerser, validerFichier } from '../../lib/admin.js';
+import { APP } from '../../config/app.js';
 import { messageErreur } from '../../lib/outils.js';
 import { useRequete } from '../../lib/useRequete.js';
 
@@ -19,6 +20,7 @@ const titreDepuis = (nom) => nom.replace(/\.[^.]+$/, '').replace(/_+/g, ' ').tri
 
 const initial = (doc) => ({
   titre: doc?.titre ?? '',
+  discipline: doc?.domaine ?? '',
   semestre: doc?.semestre ?? '',
   matiere: doc?.matiere_id ?? '',
   type: doc?.type ?? '',
@@ -35,14 +37,15 @@ export default function FormulaireDocument({ doc, onTermine }) {
 
   // La matière porte déjà la filière et le niveau : inutile de les demander.
   const { data: matieres, erreur: erreurMatieres } = useRequete(async () => {
-    if (!v.semestre) return [];
-    const { data, error } = await supabase.from('matieres').select('id, nom, niveau, filieres(code)')
-      .eq('semestre', v.semestre).order('nom');
+    if (!v.discipline || !v.semestre) return [];
+    let q = supabase.from('matieres').select('id, nom, niveau, filieres(code)').eq('semestre', v.semestre);
+    q = v.discipline === 'Autre' ? q.is('domaine', null) : q.eq('domaine', v.discipline);
+    const { data, error } = await q.order('nom');
     if (error) throw error;
     return data;
-  }, [v.semestre]);
+  }, [v.discipline, v.semestre]);
 
-  const changer = (cle) => (e) => setV({ ...v, [cle]: e.target.value, ...(cle === 'semestre' && { matiere: '' }) });
+  const changer = (cle) => (e) => setV({ ...v, [cle]: e.target.value, ...((cle === 'semestre' || cle === 'discipline') && { matiere: '' }) });
 
   async function envoyer(e) {
     e.preventDefault();
@@ -99,10 +102,11 @@ export default function FormulaireDocument({ doc, onTermine }) {
   return (
     <form onSubmit={envoyer} className="grid gap-3 sm:grid-cols-2">
       {doc && <div className="sm:col-span-2">{texte('titre', 'Titre', { required: true, maxLength: 200 })}</div>}
+      {liste('discipline', 'Discipline', [...APP.disciplines, 'Autre'].map((d) => [d, d]))}
       {liste('semestre', 'Semestre', semestres.map((s) => [s.numero, s.nom]))}
-      {liste('matiere', 'Matière', (matieres ?? []).map((m) => [m.id, `${m.nom} (${m.filieres.code} ${m.niveau})`]), { disabled: !v.semestre })}
+      {liste('matiere', 'Matière', (matieres ?? []).map((m) => [m.id, `${m.nom} (${m.filieres.code} ${m.niveau})`]), { disabled: !v.discipline || !v.semestre })}
       {erreurMatieres && <p role="alert" className="text-sm text-red-600 sm:col-span-2">{erreurMatieres}</p>}
-      {v.semestre && matieres?.length === 0 && <p className="discret sm:col-span-2">Aucune matière ici : créez-la dans l'onglet Matières.</p>}
+      {v.discipline && v.semestre && matieres?.length === 0 && <p className="discret sm:col-span-2">Aucune matière ici : créez-la dans l'onglet Matières.</p>}
       {liste('type', 'Type', types.map((t) => [t, t]))}
       <div>
         <label htmlFor={id('fichier')} className="libelle">Fichier (20 Mo max){doc ? ' : laisser vide pour conserver' : ''}</label>

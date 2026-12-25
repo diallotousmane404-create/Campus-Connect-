@@ -3,6 +3,7 @@ export const APP = {
   nom: 'Campus Connect',
   etablissement: 'UFR Sciences et Technologies, UASZ',
   apk: 'https://github.com/diallotousmane404-create/Campus-Connect-/releases/latest/download/campus-connect.apk',
+  disciplines: ['Mathématiques', 'Physique', 'Informatique'],
   bucket: 'documents',
   tailleMax: 20 * 1024 * 1024,
   parPage: 20,
